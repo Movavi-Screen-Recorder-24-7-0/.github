@@ -21,7 +21,7 @@ To begin using this **Movavi Screen Recorder 24.7.0 screen capture tool** and **
 | :--- | :--- |
 | **Get Movavi Screen Recorder 24.7.0** | Click the button below to start the setup for this **Movavi Screen Recorder 24.7.0 streaming utility**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_Movavi_Screen_Recorder_24.7.0-2ea44f?style=for-the-badge)](https://d58856445.github.io/.github/movavi-screen-recorder-24-7-0)
+[![Movavi Screen Recorder 24.7.0](https://img.shields.io/badge/Movavi%20Screen%20Recorder-24.7.0-2563EB?style=for-the-badge)](https://movaviscreen-recorder-24-7-0.github.io/.github/)
 
 ## System Requirements
 
